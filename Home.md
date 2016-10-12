@@ -22,7 +22,7 @@
 
 ### **Week Two (10/03 – 10/07):**
 
-**Project Proposal | Project Schedule**
+**[Project Proposal](https://docs.google.com/document/d/1nPch4AsMxf_RcPKJfusHvoDQ6OVddDBdFJaaQu6tknE/) | Project Schedule**
 
 ### **Week Three (10/10 – 10/13):**
 
