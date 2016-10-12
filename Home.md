@@ -16,15 +16,15 @@
 
 **NICOLE FEODOROV (nsfeodorov@gmail.com)**
 
-Week One (9/26 - 9/30)
+### Week One (9/26 - 9/30)
 
 Client Survey | Client Staging Area | Development Staging Server
 
-Week Two (10/03 – 10/07):
+### Week Two (10/03 – 10/07):
 
 Project Proposal | Project Schedule
 
-Week Three (10/10 – 10/13):
+### Week Three (10/10 – 10/13):
 
 Due: Information Architecture & Set Up WordPress & GitHub
 
