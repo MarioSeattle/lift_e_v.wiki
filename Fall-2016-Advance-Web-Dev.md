@@ -18,7 +18,7 @@
 
 ### **Week One (9/26 - 9/30)**
 
-**[Client Survey](https://docs.google.com/document/d/1uXvbgcbTh4zUKKxeeK4q2KEE9qrbTLp2YLTIPA3UM58)| [Client Staging Area](https://github.com/MarioSeattle/lift_e_v/wiki/Home) | [Development Staging Server](http://lift.alloseattle.com/)**
+**[Client Survey](https://docs.google.com/document/d/1uXvbgcbTh4zUKKxeeK4q2KEE9qrbTLp2YLTIPA3UM58)| [Client Staging Area](https://github.com/MarioSeattle/lift_e_v/wiki/Fall-2016-Advance-Web-Dev) | [Development Staging Server](http://lift.alloseattle.com/)**
 
 ### **Week Two (10/03 – 10/07):**
 
