@@ -4,7 +4,7 @@
 
 **Contact Name: Gloria Burges (gloria@jazz-inc.com)**
 
-**Development Staging Server[www.thelifteveryvoicefoundation.com](http://lift.alloseattle.com/)**
+**Development Staging Server[www.lift.alloseattle.com](http://lift.alloseattle.com/)**
 
 **Team Members:**
 
