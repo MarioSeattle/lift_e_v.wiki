@@ -27,6 +27,8 @@
 ### **Week Three (10/10 – 10/13):**
 
 **Due: Information Architecture & Set Up WordPress & GitHub**
+***
+
 
 Week Four (10/17 – 10/21):
 
@@ -63,3 +65,5 @@ Lab: Both Designers & Developers should work on WordPress integration of Final W
 Finals Week (12/12 – 12/16):
 
 Due: Final Presentations will be held Thursday – December 15th from 7:00pm to 9:15pm in room BE3174. The URL of your Final Website & Hand-Off is due no later than midnight of Friday, December 16th for review and grade.
+***
+**__**
