@@ -26,7 +26,7 @@
 
 ### **Week Three (10/10 – 10/13):**
 
-**Due: Information Architecture & Set Up WordPress & GitHub**
+### Due: Information Architecture & Set Up WordPress & GitHub
 ***
 
 
