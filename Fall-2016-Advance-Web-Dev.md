@@ -33,11 +33,11 @@
 
 Week Four (10/17 – 10/21):
 
-Lab: Content Layout (Wireframes) & Create WordPress Content & Menu System
+**Lab: Content Layout (Wireframes) & Create WordPress Content & Menu System**
 
 Week Five (10/24 – 10/28):
 
-Due: Content Layout (Wireframes) & Create WordPress Content & Menu System
+**Due: Content Layout (Wireframes) & Create WordPress Content & Menu System**
 
 Week Six (10/31 – 11/04):
 
