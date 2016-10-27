@@ -26,7 +26,7 @@
 
 ### **Week Three (10/10 – 10/13):**
 
-**Due: Information Architecture & Set Up WordPress & GitHub** 
+**Due:[Information Arquitecture](https://docs.google.com/document/d/1Kmarki9aKJwgBfWXJZV-ZnRLG6ziCfFqeEQVf60O2Qs/edit?usp=sharing) & Set Up WordPress & GitHub** 
 **_The group got the ok from the instructor Mike Sinkula!_**
 
 
