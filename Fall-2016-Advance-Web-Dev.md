@@ -33,7 +33,7 @@
 
 ### **Week Four (10/17 – 10/21):**
 
-**Lab: [Content Layout (Wireframes)](https://docs.google.com/document/d/1yNsc2ZcIdYSXEh_aKLEiF0AHVAMSp5RFpAuS81dwFAg/edit?usp=sharing) & Create WordPress Content & Menu System**
+**Lab: Content Layout (Wireframes) & Create WordPress Content & Menu System**
 
 ### **Week Five (10/24 – 10/28):**
 
