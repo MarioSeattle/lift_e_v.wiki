@@ -37,7 +37,7 @@
 
 ### **Week Five (10/24 – 10/28):**
 
-**Due: [Content Layout (Wireframes)](https://docs.google.com/document/d/1yNsc2ZcIdYSXEh_aKLEiF0AHVAMSp5RFpAuS81dwFAg/edit?usp=sharing) & Create WordPress Content & Menu System**
+**Due: [Content Layout (Wireframes)](https://assets.adobe.com/link/8effc96c-d341-4c5e-5f47-9f2973ce6c51?section=activity_public&page=1) & Create WordPress Content & Menu System**
 
 Week Six (10/31 – 11/04):
 
