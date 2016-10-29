@@ -33,7 +33,7 @@
 
 ### **Week Four (10/17 – 10/21):**
 
-**Lab: Content Layout (Wireframes) & Create WordPress Content & Menu System**
+**LAB: Content Layout (Wireframes) & Create WordPress Content & Menu System**
 
 ### **Week Five (10/24 – 10/28):**
 
@@ -41,7 +41,7 @@
 
 Week Six (10/31 – 11/04):
 
-Lab: Visual Design Studies & WordPress Prototype Theme Creation
+LAB: Visual Design Studies & WordPress Prototype Theme Creation
 
 Week Seven (11/07 – 11/11):
 
@@ -57,11 +57,11 @@ Holiday: Thanksgiving Day Due: Visual Design Implementation & Development
 
 Week Ten (11/28 – 12/02):
 
-Lab: Both Designers & Developers should work on WordPress integration of Final Websites.
+LAB: Both Designers & Developers should work on WordPress integration of Final Websites.
 
 Week Eleven (12/05 – 12/09):
 
-Lab: Both Designers & Developers should work on WordPress integration of Final Websites.
+LAB: Both Designers & Developers should work on WordPress integration of Final Websites.
 
 Finals Week (12/12 – 12/16):
 
