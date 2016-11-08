@@ -26,7 +26,7 @@
 
 ### **Week Three (10/10 – 10/13):**
 
-**Due: [Information Arquitecture](https://docs.google.com/document/d/1Kmarki9aKJwgBfWXJZV-ZnRLG6ziCfFqeEQVf60O2Qs/edit?usp=sharing) & Set Up WordPress & GitHub** 
+**Due: [Information Architecture](https://docs.google.com/document/d/1Kmarki9aKJwgBfWXJZV-ZnRLG6ziCfFqeEQVf60O2Qs/edit?usp=sharing) & Set Up WordPress & GitHub** 
 **_The group got the ok from the instructor Mike Sinkula!_**
 
 
@@ -46,6 +46,9 @@ LAB: Visual Design Studies & WordPress Prototype Theme Creation
 Week Seven (11/07 – 11/11):
 
 Due: Visual Design Studies & WordPress Prototype Theme Creation
+[Design Study #1](http://edison.seattlecentral.edu/~Nicole.Feodorov/WEB_210/designStudyREDsmall.pdf)
+[Design Study #2](http://edison.seattlecentral.edu/~Nicole.Feodorov/WEB_210/designStudyBLUEsmall.pdf)
+[Design Study #3](http://edison.seattlecentral.edu/~Nicole.Feodorov/WEB_210/designStudyBLUE-YELLOWsmall.pdf)
 
 Week Eight (11/14 – 11/18):
 
