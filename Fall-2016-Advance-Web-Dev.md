@@ -39,11 +39,11 @@
 
 **Due: [Content Layout (Wireframes)](https://assets.adobe.com/link/8effc96c-d341-4c5e-5f47-9f2973ce6c51?section=activity_public&page=1) & Create WordPress Content & Menu System**
 
-Week Six (10/31 – 11/04):
+### **Week Six (10/31 – 11/04):**
 
 LAB: Visual Design Studies & WordPress Prototype Theme Creation
 
-Week Seven (11/07 – 11/11):
+### **Week Seven (11/07 – 11/11):**
 
 **Due: Visual Design Studies** & **WordPress Prototype Theme Creation**
 * [Design Study #1](http://edison.seattlecentral.edu/~Nicole.Feodorov/WEB_210/designStudyREDsmall.pdf)
