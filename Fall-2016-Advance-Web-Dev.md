@@ -52,7 +52,7 @@ LAB: Visual Design Studies & WordPress Prototype Theme Creation
 
 Week Eight (11/14 – 11/18):
 
-Due: Design Specifications & Visual Assets Lab: Visual Design Implementation & Development
+Due: [Design Specifications](http://adobe.ly/2fPxjmn) & Visual Assets Lab: Visual Design Implementation & Development
 
 Week Nine (11/21 – 11/25):
 
