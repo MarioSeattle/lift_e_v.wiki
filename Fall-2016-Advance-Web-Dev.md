@@ -70,6 +70,7 @@ Finals Week (12/12 – 12/16):
 
 Due: Final Presentations will be held Thursday – December 15th from 7:00pm to 9:15pm in room BE3174. The URL of your Final Website & Hand-Off is due no later than midnight of Friday, December 16th for review and grade.
 
+### **Final**
 [Final site on Mario's server](http://lift.alloseattle.com/)
 
 [Final site on clients server](http://thelifteveryvoicefoundation.org/)
